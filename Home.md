@@ -6,7 +6,7 @@ We know you're excited to jump in and start coding, so we made the startup proce
 
 Enjoy!
 
-Link to run GradBot -->[https://relowe.github.io/gradbot/](https://relowe.github.io/gradbot/"https://relowe.github.io/gradbot/")
+Link to run GradBot -->https://relowe.github.io/gradbot/
 
 **Here you will find information on:**
 
