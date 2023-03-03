@@ -11,7 +11,7 @@
 
 5. [[Gradbot Student Assignments|Gradbot Student Assignments]]
 
-6. [[Troubleshooting & FAQ|Troubleshooting & FAQ]]
+6. [[Troubleshooting & FAQ|Troubleshooting and FAQ]]
 
 7. [[Glossary|Glossary]]
 
