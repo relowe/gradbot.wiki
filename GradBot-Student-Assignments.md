@@ -19,6 +19,8 @@ In this assignment, you will construct a function that will allow you to easily 
 
 4. r=0.065 m, L=0.238 m
 
+---
+
 ### Procedure
 
 1. Working as a class, solve the equations so that given a desired *V<sub>x</sub>* and *V<sub>yaw</sub>*, we can compute a corresponding power setting for the motors.
