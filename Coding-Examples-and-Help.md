@@ -209,7 +209,7 @@ Note: If you enter a while loop, the **ENTIRE** loop will finish before testing 
 
 <br />
 
-**Do-While Loops:**
+## Do-While Loops:
 
 **Definition:** These loops are very similar to while-loops, with one major difference. A do-while loop is guaranteed to execute at least one time since its conditional is at the bottom. This is known as an exit-controlled loop.
 
