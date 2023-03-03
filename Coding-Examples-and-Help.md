@@ -1,6 +1,5 @@
-# Code
 
-### Jump to:
+# Jump to:
 
 - [System Functions](#system-functions)
 
