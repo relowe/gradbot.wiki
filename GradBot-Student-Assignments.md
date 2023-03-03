@@ -64,14 +64,18 @@ https://tinyurl.com/robotics-turnin. For “assignment” put “Lab 1”. You m
 
 ## Lab 2: Turtle Graphics
 
---
+---
 
 ## Lab 3: Braitenberg Vehicles
 
---
+---
 
 ## Lab 4: Obstacle Avoidance
 
---
+---
 
 ## Lab 5: Battle Bots
+
+---
+
+## Turtle Graphics Examples
