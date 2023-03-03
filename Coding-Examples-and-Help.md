@@ -42,7 +42,7 @@ To use a delay, we will use this function:
 
 In GradBot, we measure delay time in milliseconds. There are 1000 milliseconds in a second. Increase or decrease the milliseconds in the delay to shorten or lengthen the time the delay is active.
 
-### Conditional Statements and Nesting:
+## Conditional Statements and Nesting:
 
 ==Conditional Statement:== A conditional statement is a set of rules performed if a certain condition is met.
 
