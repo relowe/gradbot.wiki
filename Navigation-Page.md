@@ -3,7 +3,7 @@
 
 1. [[Getting Started|Parts and Functionalities]]
 
-2. [[Navigating GradBot|Parts and Functionalities]]
+2. [[Navigating GradBot|Navigating Gradbot]]
 
 3. [[Robot Parts with Code|Parts and Functionalities]]
 
