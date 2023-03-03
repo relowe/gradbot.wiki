@@ -1,19 +1,17 @@
 
 # Table of Contents
 
-1. [[Getting Started|Parts and Functionalities]]
+1. [[Navigating GradBot|Navigating Gradbot]]
 
-2. [[Navigating GradBot|Navigating Gradbot]]
+2. [[Robot Parts with Code|Parts and Functionalities]]
 
-3. [[Robot Parts with Code|Parts and Functionalities]]
+3. [[Coding Examples and Help|Coding Examples and Help]]
 
-4. [[Coding Examples and Help|Coding Examples and Help]]
+4. [[Gradbot Student Assignments|Gradbot Student Assignments]]
 
-5. [[Gradbot Student Assignments|Gradbot Student Assignments]]
+5. [[Troubleshooting & FAQ|Troubleshooting and FAQ]]
 
-6. [[Troubleshooting & FAQ|Troubleshooting and FAQ]]
-
-7. [[Glossary|Glossary]]
+6. [[Glossary|Glossary]]
 
 
 ## Notes for Creator
