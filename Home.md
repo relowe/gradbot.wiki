@@ -1,1 +1,11 @@
-Welcome to the gradbot wiki!
+# Welcome to the GradBot wiki!
+
+Here you will find information on
+
+* Parts and Part Functionalities
+* Troubleshooting
+* FAQ
+* Code Examples
+* Student Assignments
+
+**We hope you enjoy your time with GradBot. Happy Coding!**
