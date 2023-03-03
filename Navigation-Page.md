@@ -1,6 +1,3 @@
-# GradBot Guide
-
-This is an overview, guide, and reference to be used for the GradBot software developed by Dr. Bob Lowe and his students. This guide is designed to help in the development of software and the further a student's understanding of the system and its functionalities.
 
 # Table of Contents
 
