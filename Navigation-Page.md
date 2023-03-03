@@ -3,34 +3,20 @@
 This is an overview, guide, and reference to be used for the GradBot software developed by Dr. Bob Lowe and his students. This guide is designed to help in the development of software and the further a student's understanding of the system and its functionalities.
 
 # Table of Contents
-[[Link Text|WikiPage]]
-1. [[Getting Started|#getting-started]]
 
-2. [Navigating GradBot](#navigating-gradbot)
+1. [[Getting Started|Parts and Functionalities]]
 
-3. [Parts](#parts)
+2. [[Navigating GradBot|Parts and Functionalities]]
 
-	a. [Motor](#motor)
+3. [[Robot Parts with Code|Parts and Functionalities]]
 
-	b. [Marker](#marker)
+4. [[Coding Examples and Help|Coding Examples and Help]]
 
-	c. [Light](#light)
+5. [[Gradbot Student Assignments|Gradbot Student Assignments]]
 
-	d. [Light Sensor](#light-sensor)
+6. [[Troubleshooting & FAQ|Troubleshooting & FAQ]]
 
-	e. [Range Sensor](#range-sensor)
-
-	f.  [Laser](#laser)
-
-	g. [Chassis](#chassis)
-
-4. [Code](#code)
-
-5. [Troubleshooting](#troubleshooting)
-
-6. [Glossary](#glossary)
-
-7. [FAQ](#faq)
+7. [[Glossary|Glossary]]
 
 # Code
 
