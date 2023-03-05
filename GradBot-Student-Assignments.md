@@ -120,28 +120,132 @@ for(var i=1; i <= 4; i = i+1) {
 }
 ```
 
----
-
-Write a program to draw your own interesting figures. This could be a scene of some kind, or a geometric shape. The key thing is that you experiment with what your robot can do! The best pictures will be awarded a certificate at the end of the summer institute.
-
-To submit your assignment, email a screenshot of your picture and your robot.txt file to [relowe@pstcc.edu](mailto:relowe@pstcc.edu). Make the message’s subject: “<Your Name> Lab 2”
-### Getting Creative and Submitting your Assignment
-
-
-
-
 2. Look at the “for” loop and note how it repeats its contents a fixed number of times.
 
 3. Alter the code so that your turtle makes left-hand turns instead of right-hand turns.
 
 4. Alter the code so that your turtle moves backward instead of forward.
 
+---
+
+### Getting Creative and Submitting your Assignment
+
+Write a program to draw your own interesting figures. This could be a scene of some kind, or a geometric shape. The key thing is that you experiment with what your robot can do! The best pictures will be awarded a certificate at the end of the summer institute.
+
+To submit your assignment, email a screenshot of your picture and your robot.txt file to [relowe@pstcc.edu](mailto:relowe@pstcc.edu). Make the message’s subject: “*Your Name* Lab 2”
+
+---
+
+### Turtle Functions
+
+```
+function setSpeed(vx, vyaw) {
+  const r = 0.065;    //wheel radius
+  const l = 0.238;    //axle length
+  var sleft;          //left speed
+  var sright;         //right speed
+  var lpower;         //left power
+  var rpower;         //right power
+  
+  // Compute lpower and rpower
+  sright = 1/r * vx - l/(2*r) * vyaw;
+  sleft = 2/r * vx - sright;
+  lpower = 100/6.8 * sleft;
+  rpower = 100/6.8 * sright;
+
+  left.setPower(lpower);
+  right.setPower(rpower);
+}
+
+// Turtle Graphics
+const tspeed=0.4;  //rolling speed
+const trot=0.25;   //rotation speed
+
+async function forward(d) 
+{
+  // calculate move time
+  var t = d/tspeed;
+
+  // move for the specified time
+  setSpeed(tspeed, 0);
+  await delay(t*1000);
+  setSpeed(0, 0);
+}
+
+async function back(d) 
+{
+  // calculate move time
+  var t = d/tspeed;
+  
+  // move for the specified time
+  setSpeed(-tspeed, 0);
+  await delay(t*1000);
+  setSpeed(0, 0);
+}
+
+function toRadians(deg) 
+{
+  return Math.PI * deg / 180.0;
+}
+
+async function turnLeft(d) 
+{
+  // calculate move time
+  var t = toRadians(d) / trot;
+  
+  // move for the specified time
+  setSpeed(0, -trot);
+  await delay(t*1000);
+  setSpeed(0, 0);
+}
+
+async function turnRight(d)
+{
+  // calculate move time
+  var t = toRadians(d) / trot;
+  
+  // move for the specified time
+  setSpeed(0, trot);
+  await delay(t*1000);
+  setSpeed(0, 0);
+}
+//////////////////////////////////////
+```
+
+![image](https://user-images.githubusercontent.com/118202559/222969867-9f250b47-e216-476b-8e46-22f2589ee542.png)
+
+---
 
 ## Lab 3: Braitenberg Vehicles
 
+### Introduction
 
+In this lab, we will be replicating some of the famous “Braitenberg Vehicles” as described in Valentino Braitenberg’s classic book Vehicles: Experiments in Synthetic Psychology (MIT Press 1984). This lab is an exploration of simple stimulus and response control, and we should see that intelligent behavior can emerge from rather simple control schemes.
+
+Because this lab is mainly about observation, you will need to create a word document. In each problem, add your answers to the document. This is the document you will submit at the end of the assignment. 
 
 ---
+
+### Getting Started
+
+The first thing to do is connect to the robot simulator at: https://relowe.github.io/gradbot/
+
+**Note:** The robot simulator may have changed since the last time you opened it, so please be sure to refresh the page by holding shift while you click reload. This will make sure your locally cached version of the program is up to date.
+
+---
+
+### Vehicle 1-Getting Started
+
+The first vehicle is called “Getting Around.” Braitenberg’s diagram of this vehicle is:
+
+![image](https://user-images.githubusercontent.com/118202559/222970678-c8eecb1d-f50f-49f7-ac45-e897f6834d97.png)
+
+The idea is we have a single light sensor connected to a single motor. Of course, we can’t have just one motor in our simulator, but we can have one light sensor and connect it to both motors!
+
+**Construction of Vehicle 1**
+
+1. Add a single light sensor to your robot.
+2. Change the name of the light sensor to “light”
 
 ## Lab 4: Obstacle Avoidance
 
