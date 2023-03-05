@@ -247,10 +247,29 @@ The idea is we have a single light sensor connected to a single motor. Of course
 1. Add a single light sensor to your robot.
 2. Change the name of the light sensor to “light”
 
+---
+
 ## Lab 4: Obstacle Avoidance
+
+### Introduction
+
+In this lab, we will continue to explore sensor based control. This lab centers around using our range finder part. This part is an  analog to the HC-SR04 Ultrasonic Rangefinder. This part is very common in hobby robotics as it is a relatively inexpensive part and yet it gives a very precise range to the nearest target. The two parts of the rangefinder are a speaker and a microphone. The speaker emits a burst of ultrasonic energy, which is sound that is inaudible to humans. The microphone listens for the echo of the soundwave returning to the rangefinder, and then the computer controlling the rangefinder measures the time it takes to receive the echo. By dividing the time of flight by the speed of sound, the computer can tell how far away the nearest object is. Our simulator can mimic this part and give you experience programming for it.
 
 ---
 
+### Preparing Your Robot
+
+The first step in this lab is to prepare your robot by adding the rangefinder part. The robot should appear as shown. Name the rangefinder "range" and place it near the front of the robot. The code which triggers the ultrasound pulses happens automatically in our simulation. All you need to do to access the distance is look at the value in:
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; range.distance
+
+This is updated by the system approximately ten times per second. The number you will find in this variable is the number of meters between the sensor and the nearest object. This is why it is important that you put your sensor toward the front of the robot.
+
+---
+
+### Preparing the Simulation Environment
+
+In the simulate tab, add a wall object and move it into the path of your robot. The end result will look like the following:
 ## Lab 5: Battle Bots
 
 ---
