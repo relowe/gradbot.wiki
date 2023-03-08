@@ -303,7 +303,7 @@ while ( true ) {
 
 4. Let's alter this code so that it turns away from the obstacle. Here we will make of the "else" statement. Change the plan & act section that it reads as follows:
 
-'''
+```
   // plan & act
   if(dist > 2) {
     await forward(1);
