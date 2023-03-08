@@ -384,6 +384,7 @@ There are three sample opponents, which you can add to the simulation by clickin
 2.	**Circler** – Circler drives in a circle with a frequently changing radius. It fires its laser beam at various intervals as it spirals in and out.
 3.	**Spinner** – Spinner wobbles in a tight circle and fires its laser as rapidly as it is able.
 
+---
 
 ### Submission
 
@@ -393,3 +394,24 @@ Good luck and enjoy!
 ---
 
 ## Turtle Graphics Examples
+
+```
+Polygon 
+
+async function polygon(sides, size) 
+{
+  // calculate the exterior angle rotation 
+  var angle = 180 - (sides - 2) * 180 / sides; 
+  
+  // draw each side and turn its corner 
+  for(var i=1; i<=sides; i++) { 
+     await forward(size); 
+     await turnRight(angle); 
+  }
+ }
+/////////////////////////////////////////////////////
+
+marker.penDown();
+await polygon(6, 2);
+
+```
