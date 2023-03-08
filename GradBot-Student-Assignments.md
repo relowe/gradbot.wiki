@@ -346,7 +346,8 @@ If your robot’s loop slows things down, it will be disqualified. (If you follo
 2.	Add a light to your robot. Place it somewhere along the center line of your robot.
 3.	Set the fill color of the light to “red.”
 4.	Add a laser to your robot.
-![image](https://user-images.githubusercontent.com/100154251/223624834-a48632eb-bcd8-4152-954f-829d32e170a0.png)     5.Change the name of the laser to “laser.”
+
+![image](https://user-images.githubusercontent.com/100154251/223624834-a48632eb-bcd8-4152-954f-829d32e170a0.png)5.Change the name of the laser to “laser.”
 
 6.	Enter the following basic code for the battle bot (Below the slashes after your functions if you are keeping any of them):
 
