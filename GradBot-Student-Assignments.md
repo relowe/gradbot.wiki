@@ -328,6 +328,67 @@ Send an email to [relowe@pstcc.edu](mailto:relowe@pstcc.edu) with the subject �
 
 ## Lab 5: Battle Bots
 
+### Introduction
+Now that you’ve learned how to program a robot, and how to make it respond to its environment, it is time to put this knowledge to good use! We will hold a double-elimination tournament where robot swill be pitted against each other in a game of laser tag. The rules of the game are as follows:
+1.	Your robot must have a red light mounted somewhere along the center-line of the robot.
+2.	Your robot must have at least one laser.
+3.	If your robot is hit by at least three laser blasts, it will explode and you lose the match.
+4.	Your robot draws energy for its lasers from a special battery. This battery can only provide enough energy for 50 laser blasts. You may put as many lasers as you like on your robot, but if you fire multiple lasers, you will exhaust your shots quickly!
+5.	If both robots run out of laser blasts before one is destroyed, the match will be decided by a random coin toss.
+6.	Your battle bot’s control loop must end with “await delay(100);” 
+If your robot’s loop slows things down, it will be disqualified. (If you follow the code in the next section, you should be fine.)
+
+---
+
+### Constructing the Basic Battle Bot
+
+1.	Create a new robot. (Though you may want to make use of your turtle functions for ease of control Feel free to make use of the code from previous labs.
+2.	Add a light to your robot. Place it somewhere along the center line of your robot.
+3.	Set the fill color of the light to “red.”
+4.	Add a laser to your robot.
+![image](https://user-images.githubusercontent.com/100154251/223624834-a48632eb-bcd8-4152-954f-829d32e170a0.png)     5.Change the name of the laser to “laser.”
+
+6.	Enter the following basic code for the battle bot (Below the slashes after your functions if you are keeping any of them):
+
+```
+
+//Battle Bot Control Loop
+while(true) {
+    // get data from the sensors
+
+    // plan & act
+    laser.fire();
+
+    // required 0.1 second delay
+    await delay(100);
+} 
+
+```
+7.	Try the robot out. It will stay in place and fire its laser once every second. That’s another detail to keep in mind. Your laser requires 1 second to recharge in between laser blasts.
+
+---
+
+### Strategy and Finishing Up
+
+Ok, so your basic battle bot will not do very will in the competition. You really need to help it out! Add sensors and other parts to allow your robot to seek out and destroy the competition. Remember, your opponent will have a red light on their robot. So maybe you want to work out some way to for the light sensors to guide you toward your target. (Maybe think about some of those vehicle strategies from lab 3 or the range finder from lab 4. Both can see the opponent!) 
+
+---
+
+### Sample Opponents
+
+
+There are three sample opponents, which you can add to the simulation by clicking on their respective buttons. These robots are equipped with the standard hardware, and they do not use sensors. They simply roll and fire in different patterns. Try to program your robot so it can seek and destroy all three sample opponents. The sample robots are:
+
+1.	**Rover**– Rover will roam around the arena, driving the perimeter. It fires its laser beam after each change of direction.
+2.	**Circler** – Circler drives in a circle with a frequently changing radius. It fires its laser beam at various intervals as it spirals in and out.
+3.	**Spinner** – Spinner wobbles in a tight circle and fires its laser as rapidly as it is able.
+
+
+### Submission
+
+Email your robot file to [relowe@pstcc.edu](mailto:relowe@pstcc.edu). For full credit, your robot must have at least some changes from the basic battle bot. Though, really, I want you to have fun with this. Your robot will be competing against the other robots in the summer institute, and certificates will be awarded to the winners.
+Good luck and enjoy!
+
 ---
 
 ## Turtle Graphics Examples
