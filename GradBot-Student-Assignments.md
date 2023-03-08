@@ -270,6 +270,62 @@ This is updated by the system approximately ten times per second. The number you
 ### Preparing the Simulation Environment
 
 In the simulate tab, add a wall object and move it into the path of your robot. The end result will look like the following:
+
+![image](https://user-images.githubusercontent.com/100154251/223613509-dd62d1a7-dce4-4d4b-b9a6-dd07fa94859a.png)
+
+---
+
+### Coding for Obstacle Avoidance
+
+Now we are going to write the program that will allow our robot to avoid obstacles. To do this follow these steps:
+
+1. Copy and paste your turtle functions and constants (setSpeed, tspeed, trot, forward, back, turnLeft, and turnRight) into your code window. You should have these in funtions.txt. 
+
+2. Enter the following code below the slashes after the last function:
+
+```
+while ( true ) {
+  // sense
+  var dist = range.distance;
+  
+  // plan & act
+  if(dist > 2) {
+    await forward(1);
+  } 
+  
+  // delay to make this a 10hz loop
+  await delay(100);
+}
+
+```
+
+3. Run this code and observe what it does. Note that this follows the "sense, plan. act" pattern we established in the previous lab. One new thing is the if statement. If the condition in the parenthesis is true, then we execute the code in the curly braces, otherwise we skip it.
+
+4. Let's alter this code so that it turns away from the obstacle. Here we will make of the "else" statement. Change the plan & act section that it reads as follows:
+
+'''
+  // plan & act
+  if(dist > 2) {
+    await forward(1);
+  } else {
+    await turnRight(90);
+  }
+
+```
+5. Now the robot turns away from the obstacles. One last challenge remains and that is for you to solve it! The robot avoids the obstacle, but ideally it should drive around it. Alter the program so that when your robot encounters the obstacle, it drives in the path shown below. Remember, it is up to you to invent this code. Good luck!
+
+
+![image](https://user-images.githubusercontent.com/100154251/223619354-547c4d17-b592-4ab9-8f25-34fa61a8b1bb.png)
+
+
+---
+
+### Submission
+
+Send an email to [relowe@pstcc.edu](mailto:relowe@pstcc.edu) with the subject “<Your Name> Lab 3” and attach your robot file. Send the email to submit your lab.
+
+---
+
 ## Lab 5: Battle Bots
 
 ---
