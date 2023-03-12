@@ -251,7 +251,7 @@ The idea is we have a single light sensor connected to a single motor. Of course
 ![image](https://user-images.githubusercontent.com/100154251/224519222-635017e6-1ee5-4390-aaf8-ffdf1171e2ff.png)
 
 
-
+This code will serve as the starting point for our robots. Notice that the planning function multiplies the light sensor’s intensity by 10. This is because the values are typically too small to directly move the motors at a satisfying speed. Also notice how both motors receive the same “plan”. This is the way we connect motors directly to the light sensors, by passing their values multiplied by some constant to the motors.
 
 
 ---
