@@ -247,10 +247,11 @@ The idea is we have a single light sensor connected to a single motor. Of course
 1. Add a single light sensor to your robot.
 2. Change the name of the light sensor to “light”
 3. Enter the following code:
-```
+
 ![image](https://user-images.githubusercontent.com/100154251/224518827-61a9c2c0-0d5d-4f4c-b8f0-2139f4b91008.png)
-```
+
 This code will serve as the starting point for our robots. Notice that the planning function multiplies the light sensor’s intensity by 10. This is because the values are typically too small to directly move the motors at a satisfying speed. Also notice how both motors receive the same “plan”. This is the way we connect motors directly to the light sensors, by passing their values multiplied by some constant to the motors.
+
 ---
 
 ***Observations***
