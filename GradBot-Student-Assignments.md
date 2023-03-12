@@ -415,3 +415,93 @@ marker.penDown();
 await polygon(6, 2);
 
 ```
+![image](https://user-images.githubusercontent.com/100154251/224518536-f99fd8dd-490a-4638-b183-712b9424df5c.png)
+
+---
+
+```
+Flower
+
+async function flower(petals, size) {
+  // calculate the rotation angle for each petal
+  var angle = 360/petals;
+  
+  //set up an array of colors to rotate through
+  var colors = new Array("red", "green", "purple", "blue", "pink", "magenta");
+  var ci=0;
+    
+  for(var i=0; i<petals; i++) {
+    //set the color and advance to the next one
+    marker.setColor(colors[ci]);
+    ci = ci + 1;
+    if(ci >= colors.length) {
+      ci = 0;
+    }
+    
+    //draw a square and turn
+    await polygon(4, size);
+    await turnLeft(angle);
+  }
+}
+
+/////////////////////////////////////////////////////
+
+marker.penDown();
+await flower(5, 2);
+
+```
+![image](https://user-images.githubusercontent.com/100154251/224518630-2c30b324-ec2d-47ec-9846-05bc73fdaac9.png)
+
+---
+
+```
+Tree
+async function tree(size) 
+{
+  if(size < 1) {
+    await forward(size);
+    await back(size);
+    return;
+  }
+  await forward(size/3);
+  await turnLeft(30);
+  await tree(size*2/3);
+  await turnRight(30);
+  await forward(size/6);
+  await turnRight(25); 
+  await tree(size/2);
+  await turnLeft(25);
+  await forward(size/3);
+  await turnRight(25);
+  await tree(size/2);
+  await turnLeft(25);
+  await forward(size/6);
+  await back(size);
+}
+/////////////////////////////////////////////////////
+
+marker.penDown();
+tree(4);
+
+```
+![image](https://user-images.githubusercontent.com/100154251/224518664-06e3193e-7a20-444c-961f-b4a2448cf756.png)
+
+---
+
+```
+Corrected Back Function
+
+async function back(d) 
+{
+  // calculate move time
+  var t = d/tspeed;
+  
+  // move for the specified time
+  setSpeed(-tspeed, 0);
+  await delay(t*1000);
+  setSpeed(0, 0);
+}
+```
+---
+
+
