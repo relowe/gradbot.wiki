@@ -244,9 +244,9 @@ The idea is we have a single light sensor connected to a single motor. Of course
 
 **Construction of Vehicle 1**
 
-1. Add a single light sensor to your robot.
-2. Change the name of the light sensor to “light”
-3. Enter the following code:
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1. Add a single light sensor to your robot.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2. Change the name of the light sensor to “light”
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3. Enter the following code:
 
 ![image](https://user-images.githubusercontent.com/100154251/224519222-635017e6-1ee5-4390-aaf8-ffdf1171e2ff.png)
 
@@ -288,7 +288,7 @@ Answer the following in your word document.
 5.	Experiment with different multipliers for each vehicle. What effect does changing the value of the multiplier have?
 ---
 
-###Vehicle 3: Love***
+###Vehicle 3: Love
 
 Our final vehicle is called “love”. There are two types of vehicles, and their diagram is shown below:
 
@@ -297,6 +297,7 @@ Our final vehicle is called “love”. There are two types of vehicles, and the
 Notice that the motors have little minus signs on them. This is Braitenberg’s way of showing us that here the sensors inhibit the motors rather than accelerate them. That is to say, the brighter the light is, the slower the motors will turn. In order to accomplish this, we need to change our planning function a bit. If you are using 10 as a multiplier, the planning formula would be “100 - x * 10”. Wiring the motors up will work as before.
 
 ***Observations***
+
 Answer the following in your word document.
 1.	Enter your code for vehicle 3a.
 2.	Enter your code for vehicle 3b.
