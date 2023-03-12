@@ -83,7 +83,9 @@ In this lab, we will be implementing turtle graphics. Turtle graphics is a class
 ### Coding the Turtle Functions
 
 1. Enter the functions as shown in the section titled "Turtle Functions" in Lab 2.
+
 2. Copy all your new functions into the “functions.txt” file on your flash drive. These may prove useful!
+
 3. Take a look at the function “toRadians”
 
 **Note:** Turtle graphics uses degrees, not radians in their commands as this is easier to think of while drawing shapes.
