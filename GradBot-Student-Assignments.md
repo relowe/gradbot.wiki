@@ -246,6 +246,66 @@ The idea is we have a single light sensor connected to a single motor. Of course
 
 1. Add a single light sensor to your robot.
 2. Change the name of the light sensor to “light”
+3. Enter the following code:
+```
+![image](https://user-images.githubusercontent.com/100154251/224518827-61a9c2c0-0d5d-4f4c-b8f0-2139f4b91008.png)
+```
+This code will serve as the starting point for our robots. Notice that the planning function multiplies the light sensor’s intensity by 10. This is because the values are typically too small to directly move the motors at a satisfying speed. Also notice how both motors receive the same “plan”. This is the way we connect motors directly to the light sensors, by passing their values multiplied by some constant to the motors.
+---
+
+***Observations***
+
+Answer the following questions in your word document.
+
+1.	Experiment with different multiplier values. What effect does changing the value of the multiplier have?
+2.	State, in your own words, what this robot actually does. That is, summarize its behavior.
+
+---
+
+### Vehicle 2: Fear and Anger
+
+Now we are going to move on to Braitenberg’s vehicle two which calls “fear and anger”. The diagrams of these vehicles are shown below.
+
+![image](https://user-images.githubusercontent.com/100154251/224518955-6008af9f-5889-42d3-828b-d52d97a7ad89.png)
+
+***Constructing Vehicle 2***
+1.	Move your light sensor to the upper left hand corner of the robot.
+2.	Add another light sensor and move it to the upper right hand corner of the robot.
+3.	Name the left hand sensor “leftSensor”.
+4.	Name the right hand sensor “rightSensor”.
+5.	Try connecting the sensors as shown in the diagrams. The way you connect your sensors is by changing which sensor gets to plan which motor. For instance, vehicle B can be constructed by changing the plans to: “lm = plan(rightSensor);” and “rm = plan(leftSensor);”
+
+***Observations***
+Answer the following in your word document.
+
+1.	Paste your code for vehicle 2a.
+2.	Paste your code for vehicle 2b.
+3.	Paste your code for vehicle 2c.
+4.	Braitenberg said of these vehicles that one represents anger, another represents fear, and another is just a more complex version of vehicle 1. Which vehicle belongs to which category and why? Describe how the angry, frightened, and simple vehicles behave.
+5.	Experiment with different multipliers for each vehicle. What effect does changing the value of the multiplier have?
+---
+
+###Vehicle 3: Love***
+
+Our final vehicle is called “love”. There are two types of vehicles, and their diagram is shown below:
+
+![image](https://user-images.githubusercontent.com/100154251/224519044-d3b8ba65-ab61-4539-be08-639249151a19.png)
+
+Notice that the motors have little minus signs on them. This is Braitenberg’s way of showing us that here the sensors inhibit the motors rather than accelerate them. That is to say, the brighter the light is, the slower the motors will turn. In order to accomplish this, we need to change our planning function a bit. If you are using 10 as a multiplier, the planning formula would be “100 - x * 10”. Wiring the motors up will work as before.
+
+***Observations***
+Answer the following in your word document.
+1.	Enter your code for vehicle 3a.
+2.	Enter your code for vehicle 3b.
+3.	Braitenberg describes one of these vehicles as a fickle lover and the other as a devoted lover. Which vehicle appears to be fickle? Which vehicle appears to be devoted? Explain your answers by describing the behavior of each.
+4.	Experiment with different multipliers for each vehicle. What effect does changing the value of the multiplier have?
+
+---
+
+### Assignment Submission
+
+Submit your word document by emailing it to [relowe@pstcc.edu](mailto:relowe@pstcc.edu). 
+Make your subject read: < Your Name > Lab 3.
 
 ---
 
