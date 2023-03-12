@@ -245,7 +245,9 @@ The idea is we have a single light sensor connected to a single motor. Of course
 **Construction of Vehicle 1**
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1. Add a single light sensor to your robot.
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2. Change the name of the light sensor to “light”
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3. Enter the following code:
 
 ![image](https://user-images.githubusercontent.com/100154251/224519222-635017e6-1ee5-4390-aaf8-ffdf1171e2ff.png)
@@ -272,6 +274,7 @@ Now we are going to move on to Braitenberg’s vehicle two which calls “fear a
 ![image](https://user-images.githubusercontent.com/100154251/224518955-6008af9f-5889-42d3-828b-d52d97a7ad89.png)
 
 ***Constructing Vehicle 2***
+
 1.	Move your light sensor to the upper left hand corner of the robot.
 2.	Add another light sensor and move it to the upper right hand corner of the robot.
 3.	Name the left hand sensor “leftSensor”.
@@ -279,6 +282,7 @@ Now we are going to move on to Braitenberg’s vehicle two which calls “fear a
 5.	Try connecting the sensors as shown in the diagrams. The way you connect your sensors is by changing which sensor gets to plan which motor. For instance, vehicle B can be constructed by changing the plans to: “lm = plan(rightSensor);” and “rm = plan(leftSensor);”
 
 ***Observations***
+
 Answer the following in your word document.
 
 1.	Paste your code for vehicle 2a.
@@ -288,7 +292,7 @@ Answer the following in your word document.
 5.	Experiment with different multipliers for each vehicle. What effect does changing the value of the multiplier have?
 ---
 
-###Vehicle 3: Love
+### Vehicle 3: Love
 
 Our final vehicle is called “love”. There are two types of vehicles, and their diagram is shown below:
 
