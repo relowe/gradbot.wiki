@@ -244,11 +244,11 @@ The idea is we have a single light sensor connected to a single motor. Of course
 
 **Construction of Vehicle 1**
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1. Add a single light sensor to your robot.
+1. Add a single light sensor to your robot.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2. Change the name of the light sensor to “light”
+2. Change the name of the light sensor to “light”
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3. Enter the following code:
+3. Enter the following code:
 
 ![image](https://user-images.githubusercontent.com/100154251/224519222-635017e6-1ee5-4390-aaf8-ffdf1171e2ff.png)
 
@@ -263,6 +263,7 @@ This code will serve as the starting point for our robots. Notice that the plann
 Answer the following questions in your word document.
 
 1.	Experiment with different multiplier values. What effect does changing the value of the multiplier have?
+
 2.	State, in your own words, what this robot actually does. That is, summarize its behavior.
 
 ---
@@ -276,9 +277,13 @@ Now we are going to move on to Braitenberg’s vehicle two which calls “fear a
 ***Constructing Vehicle 2***
 
 1.	Move your light sensor to the upper left hand corner of the robot.
+
 2.	Add another light sensor and move it to the upper right hand corner of the robot.
+
 3.	Name the left hand sensor “leftSensor”.
+
 4.	Name the right hand sensor “rightSensor”.
+
 5.	Try connecting the sensors as shown in the diagrams. The way you connect your sensors is by changing which sensor gets to plan which motor. For instance, vehicle B can be constructed by changing the plans to: “lm = plan(rightSensor);” and “rm = plan(leftSensor);”
 
 ***Observations***
@@ -286,9 +291,13 @@ Now we are going to move on to Braitenberg’s vehicle two which calls “fear a
 Answer the following in your word document.
 
 1.	Paste your code for vehicle 2a.
+
 2.	Paste your code for vehicle 2b.
+
 3.	Paste your code for vehicle 2c.
+
 4.	Braitenberg said of these vehicles that one represents anger, another represents fear, and another is just a more complex version of vehicle 1. Which vehicle belongs to which category and why? Describe how the angry, frightened, and simple vehicles behave.
+
 5.	Experiment with different multipliers for each vehicle. What effect does changing the value of the multiplier have?
 ---
 
@@ -304,8 +313,11 @@ Notice that the motors have little minus signs on them. This is Braitenberg’s 
 
 Answer the following in your word document.
 1.	Enter your code for vehicle 3a.
+
 2.	Enter your code for vehicle 3b.
+
 3.	Braitenberg describes one of these vehicles as a fickle lover and the other as a devoted lover. Which vehicle appears to be fickle? Which vehicle appears to be devoted? Explain your answers by describing the behavior of each.
+
 4.	Experiment with different multipliers for each vehicle. What effect does changing the value of the multiplier have?
 
 ---
@@ -398,11 +410,17 @@ Send an email to [relowe@pstcc.edu](mailto:relowe@pstcc.edu) with the subject �
 
 ### Introduction
 Now that you’ve learned how to program a robot, and how to make it respond to its environment, it is time to put this knowledge to good use! We will hold a double-elimination tournament where robot swill be pitted against each other in a game of laser tag. The rules of the game are as follows:
+
 1.	Your robot must have a red light mounted somewhere along the center-line of the robot.
+
 2.	Your robot must have at least one laser.
+
 3.	If your robot is hit by at least three laser blasts, it will explode and you lose the match.
+
 4.	Your robot draws energy for its lasers from a special battery. This battery can only provide enough energy for 50 laser blasts. You may put as many lasers as you like on your robot, but if you fire multiple lasers, you will exhaust your shots quickly!
+
 5.	If both robots run out of laser blasts before one is destroyed, the match will be decided by a random coin toss.
+
 6.	Your battle bot’s control loop must end with “await delay(100);” 
 If your robot’s loop slows things down, it will be disqualified. (If you follow the code in the next section, you should be fine.)
 
@@ -411,8 +429,11 @@ If your robot’s loop slows things down, it will be disqualified. (If you follo
 ### Constructing the Basic Battle Bot
 
 1.	Create a new robot. (Though you may want to make use of your turtle functions for ease of control Feel free to make use of the code from previous labs.
+
 2.	Add a light to your robot. Place it somewhere along the center line of your robot.
+
 3.	Set the fill color of the light to “red.”
+
 4.	Add a laser to your robot.
 
 ![image](https://user-images.githubusercontent.com/100154251/223624834-a48632eb-bcd8-4152-954f-829d32e170a0.png)5.Change the name of the laser to “laser.”
@@ -449,7 +470,9 @@ Ok, so your basic battle bot will not do very will in the competition. You reall
 There are three sample opponents, which you can add to the simulation by clicking on their respective buttons. These robots are equipped with the standard hardware, and they do not use sensors. They simply roll and fire in different patterns. Try to program your robot so it can seek and destroy all three sample opponents. The sample robots are:
 
 1.	**Rover**– Rover will roam around the arena, driving the perimeter. It fires its laser beam after each change of direction.
+
 2.	**Circler** – Circler drives in a circle with a frequently changing radius. It fires its laser beam at various intervals as it spirals in and out.
+
 3.	**Spinner** – Spinner wobbles in a tight circle and fires its laser as rapidly as it is able.
 
 ---
