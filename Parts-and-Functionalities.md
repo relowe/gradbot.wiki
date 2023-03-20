@@ -23,7 +23,7 @@ The variable p determines the speed of the robot as well as the direction of mov
 
 Setting both wheels to the same value will provide a consistent movement pattern either forward or backward. By varying the wheel speed, the vehicle can be turned in a circular motion.
 
-- ## Marker:
+- ## Marker
 
 **Functionality:** The main functionality of the marker is to draw in the space with a chosen color. This can be used to make a picture or track the robot's movement across the arena.
 
@@ -73,7 +73,7 @@ To see if the pen is currently drawing you can use:
 
 The benefits of the two previous statements come when doing loops, conditional statements, etc. which will be discussed later in the code section.
 
-- ## Light:
+- ## Light
 
 **Functionality:** The light serves as somewhat of a beacon. It serves as a target for other robots and is a requirement in the battle arena.
 
@@ -89,7 +89,7 @@ The benefits of the two previous statements come when doing loops, conditional s
 
 The variable c is being used to define a color. For instance, we can set c to be "blue" like when using the marker.
 
-- ## Light Sensor:
+- ## Light Sensor
 
 **Description:** The light sensor is designed to measure the intensity of the sensed light.
 
@@ -123,7 +123,7 @@ To find the distance we will use the following command:
 
 In our example our variable is named rangeSensor, but you may wish to rename it to something else.
 
-- ## Laser:
+- ## Laser
 
 a. The laser is the most offensive piece of equipment that your robot may use. The laser is used in combat scenarios.
 
@@ -133,7 +133,7 @@ b. To use the laser, you will use the following function:
 
 Tip: Make sure to use a delay to avoid glitches! We'll go over this more in the code section.
 
-- ## Chassis:
+- ## Chassis
 
 a. The Chassis is the body of the robot that acts as a place to position other components such as the Laser, Light, etc.
 
