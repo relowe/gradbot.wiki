@@ -236,7 +236,7 @@ The first thing to do is connect to the robot simulator at: https://relowe.githu
 
 ---
 
-### Vehicle 1-Getting Started
+### Vehicle 1:Getting Started
 
 The first vehicle is called “Getting Around.” Braitenberg’s diagram of this vehicle is:
 
