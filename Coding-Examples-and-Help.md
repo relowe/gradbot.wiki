@@ -18,7 +18,7 @@ Note: If you would like to follow along exactly with the following code, you wil
 
 ## System Functions:
 
-### Delay:
+### Delay
 
 A delay is used to wait for a certain length of time before completing the next segment of the code.
 
