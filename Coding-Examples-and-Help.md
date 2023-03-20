@@ -263,7 +263,7 @@ b. Right Turn:
 
 Note: This will create a clockwise circle.
 
-## Drawing:
+## Drawing
 
 a. Begin Drawing:
 
