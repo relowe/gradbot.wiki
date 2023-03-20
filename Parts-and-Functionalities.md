@@ -105,7 +105,7 @@ This is done by using the following command:
 
 **Default Info:** In this example we have named our Light Sensor "lightSensor" but you may wish to rename it something else.
 
-- ## Range Sensor:
+- ## Range Sensor
 
 **Description:** The range sensor gives your robot the ability to know how far away it is from an object. This can be used to avoid objects or maneuver through a course.
 
