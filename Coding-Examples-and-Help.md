@@ -1,18 +1,4 @@
 
-# Jump to:
-
-- [System Functions](#system-functions)
-
-- [Conditional Statements and Nesting](#conditional-statements-and-nesting)
-
-- [Loops](#loops)
-
-- [Moving](#moving)
-
-- [Turning](#turning)
-
-- [Drawing](#drawing)
-___
 
 The goal of the code section is to help provide a reference for students when starting projects or assignments.
 
