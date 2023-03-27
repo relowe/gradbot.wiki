@@ -18,6 +18,8 @@ At the top of the GradBot simulator are three tabs, Simulate, Build, and Code. W
 
 In this section we find the ability to modify the robot. This means adding parts and creating a more useable car. Some parts are meant for offensive abilities, such as the laser. Some parts add creative features like the marker, but each offers its own ability to be readjusted and coded for your needs.
 
+![image](https://user-images.githubusercontent.com/118202559/228055759-30afe948-45fe-4bbb-b73a-e999add5da0a.png)
+
 <br />
 
 **Code Screen:**
