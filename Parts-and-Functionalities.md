@@ -125,18 +125,18 @@ In our example our variable is named rangeSensor, but you may wish to rename it 
 
 - ## Laser
 
-a. The laser is the most offensive piece of equipment that your robot may use. The laser is used in combat scenarios.
+**Description:**The laser is the most offensive piece of equipment that your robot may use. The laser is used in combat scenarios.
 
-b. To use the laser, you will use the following function:
+**Code:**To use the laser, you will use the following function:
 
 ```laser.fire();```
 
-Tip: Make sure to use a delay to avoid glitches! We'll go over this more in the code section.
+**Note:** Make sure to use a delay to avoid glitches! We'll go over this more in the code section.
 
 - ## Chassis
 
-a. The Chassis is the body of the robot that acts as a place to position other components such as the Laser, Light, etc.
+**Description:** The Chassis is the body of the robot that acts as a place to position other components such as the Laser, Light, etc.
 
-b. The default name for the Chassis is "chassis" and it has an outline color of black with a fill color of white. These may be changed to provide any valid color combination.
+**Default Info:** The default name for the Chassis is "chassis" and it has an outline color of black with a fill color of white. These may be changed to provide any valid color combination.
 
-c. The Chassis itself does not contain any functions.
+**Code:** The Chassis itself does not contain any functions.
