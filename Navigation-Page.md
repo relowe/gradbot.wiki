@@ -11,7 +11,6 @@
 
 5. [[Troubleshooting & FAQ|Troubleshooting and FAQ]]
 
-6. [[Glossary|Glossary]]
 
 
 ## Notes for Creator
