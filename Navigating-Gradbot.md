@@ -10,6 +10,8 @@ At ground zero you have many options, but most are useless without code. Here we
 
 At the top of the GradBot simulator are three tabs, Simulate, Build, and Code. We will now transfer over to the Build tab.
 
+![image](https://user-images.githubusercontent.com/118202559/228054214-8bf849c8-bde0-4e18-861a-3d1fb8d4453f.png)
+
 <br />
 
 **Build Screen:**
