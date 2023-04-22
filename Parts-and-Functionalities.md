@@ -25,7 +25,7 @@ Setting both wheels to the same value will provide a consistent movement pattern
 
 - ## Marker
 
-**Functionality:** The main functionality of the marker is to draw in the space with a chosen color. This can be used to make a picture or track the robot's movement across the arena.
+**Functionality:** The main functionality of the marker is to draw in the arena with a chosen color. This can be used to make a picture or track the robot's movement across the arena.
 
 <br />
 
@@ -79,7 +79,7 @@ The benefits of the two previous statements come when doing loops, conditional s
 
 <br />
 
-**Default Info:** The default name for the light is part# with the number being how many parts created so far. It is recommended you change this to a more useable name such as Light.
+**Default Info:** The default name for the light is part# with the number being how many parts created so far. It is recommended you change this to a more usable name such as Light.
 
 <br />
 
@@ -87,7 +87,7 @@ The benefits of the two previous statements come when doing loops, conditional s
 
 ```Light.setColor(c)```
 
-The variable c is being used to define a color. For instance, we can set c to be "blue" like when using the marker.
+The variable c is being used to define a color. For instance, we can set c to be "blue" just like when using the marker.
 
 - ## Light Sensor
 
@@ -125,7 +125,7 @@ In our example our variable is named rangeSensor, but you may wish to rename it 
 
 - ## Laser
 
-**Description:** The laser is the most offensive piece of equipment that your robot may use. The laser is used in combat scenarios.
+**Description:** The laser is a robot part that is used in combat scenarios to destroy another robot.
 
 **Code:** To use the laser, you will use the following function:
 
