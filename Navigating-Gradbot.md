@@ -1,6 +1,6 @@
 # Gradbot Overview
 
-When first starting GradBot, you are welcomed by a simple screen with a coordinate plane, a car without any functions, and an array of menu options. Here is what we call ground zero!
+When first starting GradBot, you are welcomed by a simple screen with a coordinate plane, a robot without any functions, and an array of menu options. Here is what we call ground zero!
 
 <br />
 
