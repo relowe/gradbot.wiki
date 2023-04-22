@@ -276,4 +276,4 @@ b. Stop Drawing:
 <br>**Note:** Stop drawing is on by default.
 
 ## Additional Resources
-If you'd like to see some sample GradBot Student Assignments, click [here](https://github.com/relowe/gradbot/wiki/GradBot-Student-Assignments)
+If you'd like to see some sample GradBot Student Assignments, click [here](https://github.com/relowe/gradbot/wiki/GradBot-Student-Assignments).
