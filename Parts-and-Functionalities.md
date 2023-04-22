@@ -125,9 +125,9 @@ In our example our variable is named rangeSensor, but you may wish to rename it 
 
 - ## Laser
 
-**Description:**The laser is the most offensive piece of equipment that your robot may use. The laser is used in combat scenarios.
+**Description:** The laser is the most offensive piece of equipment that your robot may use. The laser is used in combat scenarios.
 
-**Code:**To use the laser, you will use the following function:
+**Code:** To use the laser, you will use the following function:
 
 ```laser.fire();```
 
