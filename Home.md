@@ -16,6 +16,6 @@ Link to run GradBot -->https://relowe.github.io/gradbot/
 * Code Examples
 * Student Assignments
 
-We recommend that you start [[here|[https://github.com/relowe/gradbot/wiki/Coding-Examples-and-Help]].
+We recommend that you start [[here|https://github.com/relowe/gradbot/wiki/Coding-Examples-and-Help].
  
 **We hope you enjoy your time with GradBot. Happy Coding!**
