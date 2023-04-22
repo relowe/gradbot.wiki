@@ -274,3 +274,5 @@ b. Stop Drawing:
 ```Marker.penUp();```
 
 <br>**Note:** Stop drawing is on by default.
+
+If you'd like to see some sample GradBot Student Assignments, click [here](https://github.com/relowe/gradbot/wiki/GradBot-Student-Assignments)
