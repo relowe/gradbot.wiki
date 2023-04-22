@@ -24,7 +24,8 @@ In this section we find the ability to modify the robot. This means adding parts
 
 **Code Screen:**
 
-Finally, we move on to the Code section. Although it's blank now, soon it will contain all the code you need to run your robot to its full potential. You will also notice that a Part List is provided on the side. This will allow you to understand what functions can be used for each part to help it operate. If you're ready for the next step, you can find out more about the parts and functions of GradBot by clicking [here](https://github.com/relowe/gradbot/wiki/Parts-and-Functionalities).
+Finally, we move on to the Code section. Although it's blank now, soon it will contain all the code you need to run your robot to its full potential. You will also notice that a Part List is provided on the side. This will allow you to understand what functions can be used for each part to help it operate. 
 
 ![image](https://user-images.githubusercontent.com/118202559/228056287-8ef496a2-0207-4b7c-83d9-72d43f156465.png)
 
+If you're ready for the next step, you can find out more about the parts and functions of GradBot by clicking [here](https://github.com/relowe/gradbot/wiki/Parts-and-Functionalities).
