@@ -140,4 +140,5 @@ In our example our variable is named rangeSensor, but you may wish to rename it 
 **Default Info:** The default name for the Chassis is "chassis" and it has an outline color of black with a fill color of white. These may be changed to provide any valid color combination.
 
 **Code:** The Chassis itself does not contain any functions.
+
 Now that you've read about the different parts, it's time to start learning how to code! To learn more about coding in GradBot, click [here](https://github.com/relowe/gradbot/wiki/Coding-Examples-and-Help)
