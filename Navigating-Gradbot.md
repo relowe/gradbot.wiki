@@ -6,7 +6,7 @@ When first starting GradBot, you are welcomed by a simple screen with a coordina
 
 **Simulate Screen:**
 
-At ground zero you have many options, but most are useless without code. Here we can move the robot around, add objects such as walls and lights to the field of play, and even supply our robot with some enemies to fight! We will be discussing many of these functions in later sections so skip ahead if need be.
+At ground zero you have many options, but most are useless without code. Here we can move the robot around, add objects such as walls and lights to the field of play, and even supply our robot with some enemies to fight! We will be discussing many of these functions in later sections so skip ahead if you want more information on them now.
 
 At the top of the GradBot simulator are three tabs, Simulate, Build, and Code. We will now transfer over to the Build tab.
 
