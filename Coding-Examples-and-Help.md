@@ -30,9 +30,9 @@ In GradBot, we measure delay time in milliseconds. There are 1000 milliseconds i
 
 ## Conditional Statements and Nesting
 
-==Conditional Statement:== A conditional statement is a set of rules performed if a certain condition is met.
+**Conditional Statement:** A conditional statement is a set of rules performed if a certain condition is met.
 
-==Nesting:== Occurs when one programming construct is included within another.
+**Nesting:** Occurs when one programming construct is included within another.
 
 The conditional statements we will be discussing are:
 
@@ -98,7 +98,7 @@ Get candy from Josh
 
 <br />
 
-==Nesting Statements== are when we see statements put inside of statements. The following case is an example of nesting:
+**Nesting Statements** are when we see statements put inside of statements. The following case is an example of nesting:
 
 ```
 if(condition){
