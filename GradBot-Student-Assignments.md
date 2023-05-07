@@ -430,7 +430,7 @@ If your robot’s loop slows things down, it will be disqualified. (If you follo
 
 ### Constructing the Basic Battle Bot
 
-1.	Create a new robot. (Though you may want to make use of your turtle functions for ease of control Feel free to make use of the code from previous labs.
+1.	Create a new robot (Though you may want to make use of your turtle functions for ease of control). Feel free to make use of the code from previous labs.
 
 2.	Add a light to your robot. Place it somewhere along the center line of your robot.
 
@@ -462,7 +462,7 @@ while(true) {
 
 ### Strategy and Finishing Up
 
-Ok, so your basic battle bot will not do very will in the competition. You really need to help it out! Add sensors and other parts to allow your robot to seek out and destroy the competition. Remember, your opponent will have a red light on their robot. So maybe you want to work out some way to for the light sensors to guide you toward your target. (Maybe think about some of those vehicle strategies from lab 3 or the range finder from lab 4. Both can see the opponent!) 
+Ok, so your basic battle bot will not do very will in the competition. You really need to help it out! Add sensors and other parts to allow your robot to seek out and destroy the competition. Remember, your opponent will have a red light on their robot. So maybe you want to work out some way for the light sensors to guide you toward your target. (Maybe think about some of those vehicle strategies from lab 3 or the range finder from lab 4. Both can see the opponent!) 
 
 ---
 
