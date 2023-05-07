@@ -272,7 +272,7 @@ Answer the following questions in your word document.
 
 ### Vehicle 2: Fear and Anger
 
-Now we are going to move on to Braitenberg’s vehicle two which calls “fear and anger”. The diagrams of these vehicles are shown below.
+Now we are going to move on to Braitenberg’s vehicle two which is called “fear and anger”. The diagrams of these vehicles are shown below.
 
 ![image](https://user-images.githubusercontent.com/100154251/224518955-6008af9f-5889-42d3-828b-d52d97a7ad89.png)
 
