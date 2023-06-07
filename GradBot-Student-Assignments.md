@@ -57,8 +57,7 @@ function setSpeed(vx, vyaw) {
 	
 5. Open notepad and create a file on your flash drive called “functions.txt”, copy the setSpeed function into this file so we can use it again later.
 
-6. Download your robot.txt file from the robot simulator and submit your file on 
-https://tinyurl.com/robotics-turnin. For “assignment” put “Lab 1”. You may also want to save your robot on your flash drive for later.
+6. Download your robot file from the robot simulator and submit it according to your class's instructions. For “assignment” put “Lab 1”. You may also want to save your robot on your flash drive for later.
 
 ---
 
