@@ -57,7 +57,6 @@ function setSpeed(vx, vyaw) {
 	
 5. Open notepad and create a file on your flash drive called “functions.txt”, copy the setSpeed function into this file so we can use it again later.
 
-6. Download your robot file from the robot simulator and submit it according to your class's instructions. For “assignment” put “Lab 1”. You may also want to save your robot on your flash drive for later.
 
 ---
 
@@ -321,12 +320,6 @@ Answer the following in your word document.
 
 4.	Experiment with different multipliers for each vehicle. What effect does changing the value of the multiplier have?
 
----
-
-### Assignment Submission
-
-Submit your word document by emailing it to [relowe@pstcc.edu](mailto:relowe@pstcc.edu). 
-Make your subject read: < Your Name > Lab 3.
 
 ---
 
@@ -397,13 +390,6 @@ while ( true ) {
 
 
 ![image](https://user-images.githubusercontent.com/100154251/223619354-547c4d17-b592-4ab9-8f25-34fa61a8b1bb.png)
-
-
----
-
-### Submission
-
-Send an email to [relowe@pstcc.edu](mailto:relowe@pstcc.edu) with the subject “<Your Name> Lab 3” and attach your robot file. Send the email to submit your lab.
 
 ---
 
@@ -478,9 +464,9 @@ There are three sample opponents, which you can add to the simulation by clickin
 
 ---
 
-### Submission
+### Notes on Requirements
 
-Email your robot file to [relowe@pstcc.edu](mailto:relowe@pstcc.edu). For full credit, your robot must have at least some changes from the basic battle bot. Though, really, I want you to have fun with this. Your robot will be competing against the other robots in the summer institute, and certificates will be awarded to the winners.
+For full credit, your robot must have at least some changes from the basic battle bot. Though, really, I want you to have fun with this. Your robot will be competing against the other robots in the summer institute, and certificates will be awarded to the winners.
 Good luck and enjoy!
 
 ---
