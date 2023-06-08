@@ -124,79 +124,10 @@ To submit your assignment, email a screenshot of your picture and your robot.txt
 
 ### Turtle Functions
 
-```
-function setSpeed(vx, vyaw) {
-  const r = 0.065;    //wheel radius
-  const l = 0.238;    //axle length
-  var sleft;          //left speed
-  var sright;         //right speed
-  var lpower;         //left power
-  var rpower;         //right power
-  
-  // Compute lpower and rpower
-  sright = 1/r * vx - l/(2*r) * vyaw;
-  sleft = 2/r * vx - sright;
-  lpower = 100/6.8 * sleft;
-  rpower = 100/6.8 * sright;
+![turtle1](https://github.com/relowe/gradbot/assets/2132700/65500db8-2455-46ec-af7c-baea8c0332b4)
 
-  left.setPower(lpower);
-  right.setPower(rpower);
-}
+![turtle2](https://github.com/relowe/gradbot/assets/2132700/02dbb699-31df-47a7-a555-140c37844ee1)
 
-// Turtle Graphics
-const tspeed=0.4;  //rolling speed
-const trot=0.25;   //rotation speed
-
-async function forward(d) 
-{
-  // calculate move time
-  var t = d/tspeed;
-
-  // move for the specified time
-  setSpeed(tspeed, 0);
-  await delay(t*1000);
-  setSpeed(0, 0);
-}
-
-async function back(d) 
-{
-  // calculate move time
-  var t = d/tspeed;
-  
-  // move for the specified time
-  setSpeed(-tspeed, 0);
-  await delay(t*1000);
-  setSpeed(0, 0);
-}
-
-function toRadians(deg) 
-{
-  return Math.PI * deg / 180.0;
-}
-
-async function turnLeft(d) 
-{
-  // calculate move time
-  var t = toRadians(d) / trot;
-  
-  // move for the specified time
-  setSpeed(0, -trot);
-  await delay(t*1000);
-  setSpeed(0, 0);
-}
-
-async function turnRight(d)
-{
-  // calculate move time
-  var t = toRadians(d) / trot;
-  
-  // move for the specified time
-  setSpeed(0, trot);
-  await delay(t*1000);
-  setSpeed(0, 0);
-}
-//////////////////////////////////////
-```
 
 ![image](https://user-images.githubusercontent.com/118202559/222969867-9f250b47-e216-476b-8e46-22f2589ee542.png)
 
@@ -343,37 +274,15 @@ Now we are going to write the program that will allow our robot to avoid obstacl
 
 2. Enter the following code below the slashes after the last function:
 
-```
-while ( true ) {
-  // sense
-  var dist = range.distance;
-  
-  // plan & act
-  if(dist > 2) {
-    await forward(1);
-  } 
-  
-  // delay to make this a 10hz loop
-  await delay(100);
-}
-
-```
+![obstacle-1](https://github.com/relowe/gradbot/assets/2132700/de954579-cbd5-43c1-992e-57fb4057acd2)
 
 3. Run this code and observe what it does. Note that this follows the "sense, plan. act" pattern we established in the previous lab. One new thing is the if statement. If the condition in the parenthesis is true, then we execute the code in the curly braces, otherwise we skip it.
 
 4. Let's alter this code so that it turns away from the obstacle. Here we will make of the "else" statement. Change the plan & act section that it reads as follows:
 
-```
-  // plan & act
-  if(dist > 2) {
-    await forward(1);
-  } else {
-    await turnRight(90);
-  }
+![obstacle-2](https://github.com/relowe/gradbot/assets/2132700/0d861fb8-620b-4d75-80d9-73b5748c1038)
 
-```
 5. Now the robot turns away from the obstacles. One last challenge remains and that is for you to solve it! The robot avoids the obstacle, but ideally it should drive around it. Alter the program so that when your robot encounters the obstacle, it drives in the path shown below. Remember, it is up to you to invent this code. Good luck!
-
 
 ![image](https://user-images.githubusercontent.com/100154251/223619354-547c4d17-b592-4ab9-8f25-34fa61a8b1bb.png)
 
@@ -413,23 +322,12 @@ If your robot’s loop slows things down, it will be disqualified. (If you follo
 
 6.	Enter the following basic code for the battle bot (Below the slashes after your functions if you are keeping any of them):
 
-```
+![battlebots](https://github.com/relowe/gradbot/assets/2132700/13a5d0cd-84b7-49d3-9c27-58b7806c9d5a)
 
-//Battle Bot Control Loop
-while(true) {
-    // get data from the sensors
-
-    // plan & act
-    laser.fire();
-
-    // required 0.1 second delay
-    await delay(100);
-} 
-
-```
 7.	Try the robot out. It will stay in place and fire its laser once every second. That’s another detail to keep in mind. Your laser requires 1 second to recharge in between laser blasts.
 
 ---
+
 
 ### Strategy and Finishing Up
 
@@ -459,113 +357,23 @@ Good luck and enjoy!
 
 ## Turtle Graphics Examples
 
-```
-Polygon 
+![polygon](https://github.com/relowe/gradbot/assets/2132700/fdbd40f4-7c25-4788-9633-b5d6aaa3aa40)
 
-async function polygon(sides, size) 
-{
-  // calculate the exterior angle rotation 
-  var angle = 180 - (sides - 2) * 180 / sides; 
-  
-  // draw each side and turn its corner 
-  for(var i=1; i<=sides; i++) { 
-     await forward(size); 
-     await turnRight(angle); 
-  }
- }
-/////////////////////////////////////////////////////
-
-marker.penDown();
-await polygon(6, 2);
-
-```
 ![image](https://user-images.githubusercontent.com/100154251/224518536-f99fd8dd-490a-4638-b183-712b9424df5c.png)
 
 ---
 
-```
-Flower
+![flower](https://github.com/relowe/gradbot/assets/2132700/0f0b15fe-521f-4c1c-aee3-3b119b6ef7ec)
 
-async function flower(petals, size) {
-  // calculate the rotation angle for each petal
-  var angle = 360/petals;
-  
-  //set up an array of colors to rotate through
-  var colors = new Array("red", "green", "purple", "blue", "pink", "magenta");
-  var ci=0;
-    
-  for(var i=0; i<petals; i++) {
-    //set the color and advance to the next one
-    marker.setColor(colors[ci]);
-    ci = ci + 1;
-    if(ci >= colors.length) {
-      ci = 0;
-    }
-    
-    //draw a square and turn
-    await polygon(4, size);
-    await turnLeft(angle);
-  }
-}
-
-/////////////////////////////////////////////////////
-
-marker.penDown();
-await flower(5, 2);
-
-```
 ![image](https://user-images.githubusercontent.com/100154251/224518630-2c30b324-ec2d-47ec-9846-05bc73fdaac9.png)
 
 ---
 
-```
-Tree
-async function tree(size) 
-{
-  if(size < 1) {
-    await forward(size);
-    await back(size);
-    return;
-  }
-  await forward(size/3);
-  await turnLeft(30);
-  await tree(size*2/3);
-  await turnRight(30);
-  await forward(size/6);
-  await turnRight(25); 
-  await tree(size/2);
-  await turnLeft(25);
-  await forward(size/3);
-  await turnRight(25);
-  await tree(size/2);
-  await turnLeft(25);
-  await forward(size/6);
-  await back(size);
-}
-/////////////////////////////////////////////////////
+![tree](https://github.com/relowe/gradbot/assets/2132700/e950c29d-3299-4572-bcef-541351c63840)
 
-marker.penDown();
-tree(4);
-
-```
 ![image](https://user-images.githubusercontent.com/100154251/224518664-06e3193e-7a20-444c-961f-b4a2448cf756.png)
 
 ---
 
-```
-Corrected Back Function
-
-async function back(d) 
-{
-  // calculate move time
-  var t = d/tspeed;
-  
-  // move for the specified time
-  setSpeed(-tspeed, 0);
-  await delay(t*1000);
-  setSpeed(0, 0);
-}
-```
----
 
 
