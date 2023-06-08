@@ -92,19 +92,7 @@ In this lab, we will be implementing turtle graphics. Turtle graphics is a class
 
 1. Enter the following code below the line of slashes:
 
-```
-marker.penUp();
-await forward(5);
-await turnRight(90);
-await forward(5);
-await turnLeft(90);
-marker.penDown();
-
-for(var i=1; i <= 4; i = i+1) {
-  await forward(2);
-  await turnRight(90);
-}
-```
+![square](https://github.com/relowe/gradbot/assets/2132700/c9b4167f-fa25-4001-a738-d73f29f0842d)
 
 2. Look at the “for” loop and note how it repeats its contents a fixed number of times.
 
