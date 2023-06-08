@@ -28,22 +28,8 @@ In this assignment, you will construct a function that will allow you to easily 
 2. Type in the following skeleton of a function:
 
 
-```
-function setSpeed(vx, vyaw) {
-    const r = 0.065;    //wheel radius
-    const l = 0.238;    //axel length
-    var sleft;          //left speed
-    var sright;         //right speed
-    var lpower;         //left power
-    var rpower;         //right power
-    
-    // Compute lpower and rpower
-    // YOUR CODE HERE
+![lab1-code](https://github.com/relowe/gradbot/assets/2132700/d5654206-e3b0-4b5b-b801-9e0961b2fea3)
 
-    left.setPower(lpower);
-    right.setPower(rpower);
-}
-```
  
 3. Complete the function by implementing the math that you developed in step 1 in the part that says “YOUR CODE HERE”.
 
