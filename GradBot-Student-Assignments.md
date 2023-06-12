@@ -106,7 +106,7 @@ In this lab, we will be implementing turtle graphics. Turtle graphics is a class
 
 Write a program to draw your own interesting figures. This could be a scene of some kind, or a geometric shape. The key thing is that you experiment with what your robot can do! The best pictures will be awarded a certificate at the end of the summer institute.
 
-To submit your assignment, email a screenshot of your picture and your robot.txt file to [relowe@pstcc.edu](mailto:relowe@pstcc.edu). Make the message’s subject: “*Your Name* Lab 2”
+Take a screenshot of your robot's drawing and submit it.
 
 ---
 
